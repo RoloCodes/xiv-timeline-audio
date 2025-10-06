@@ -1,0 +1,45 @@
+0.0, "--start", , 
+8.8, "Ascalon Mercy Concealed", "cast", 2.7
+14.7, "(Buster) Ascalon's Might 1", "ability"
+16.3, "Ascalon's Might 2", "ability", , 
+17.9, "Ascalon's Might 3", "ability", , 
+32, "--untargetable" , , 
+57.9, "(Buster) Holy Shield Bash", "ability"
+63.2, "--targetable", , 
+63.6, "Ancient Quaga", "cast", 5.7
+75.8, "(Buster) Heavenly Heel", "cast", 3.7
+82.7, "(Buster) Ascalon's Might 1", "ability",
+84.3, "Ascalon's Might 2", "ability",
+86, "Ascalon's Might 3", "ability",
+100.5, "--untargetable", , 
+151, "--targetable", , 
+179, "--untargetable", ,
+179, "Thordan Dies", , 
+185.5, "--targetable", , 
+185.5, "Nidhogg Spawns", , 
+296, "--untargetable", , 
+296, "Nidhogg Dies", , 
+311.3, "--targetable", , 
+311.3, "Eyes Spawn", , 
+376, "--untargetable", , 
+376, "Eyes Die", , 
+396.2, "--targetable", , 
+396.2, "Ser Charibert Spawns", , 
+444.2, "--untargetable", , 
+444.2, "Spear of the Fury Dies", , 
+459.5, "--targetable", , 
+459.5, "Thordan Spawns", , 
+491.5, "--untargetable", , 
+514.6, "--targetable", , 
+551.8, "--untargetable", , 
+583.9, "--targetable", , 
+629.3, "--untargetable"
+629.3, "Thordan Despawns"
+639.6, "--targetable"
+639.6, "Dragons Spawn"
+789.5, "--untargetable"
+789.5, "Pyretic/Freeze"
+791.9, "Pyretic/Freeze over"
+851.3, "--targetable"
+1072.3, "--untargetable"
+1072.3, "Enrage First Hit"
